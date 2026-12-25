@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ЗАМЕНИТЬ: Заголовок вкладки браузера и описание для поисковиков/соцсетей -->
+  <title>Илья Маркевич — Личная страница</title>
+  <meta name="description" content="Личный сайт-визитка, проекты и хронология достижений.">
+
+  <!-- Шрифты: Golos Text (веб-шрифт СПбГАСУ) + JetBrains Mono для технических меток -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Архитектурный чертёжный фон -->
+  <div class="blueprint-bg" aria-hidden="true"></div>
+
+  <main class="page-shell">
+    <div class="timeline-spine">
+
+      <!-- ====================================================================
+           БЛОК 1: ВИЗИТКА (АВАТАР, ИМЯ, НИК, РОЛИ)
+           ==================================================================== -->
+      <section id="profile" class="block-section reveal">
+        <div class="avatar-wrap">
+          <img class="avatar-media avatar-media--portrait" src="assets/avatar.jpg" alt="Фото профиля">
+        </div>
+
+        <article class="card card--hero card--accent-top">
+          <div class="section-label">01 / Профиль</div>
+          <!-- ЗАМЕНИТЬ: Имя и фамилия, никнейм и список направлений -->
+          <p class="hero-fullname">Илья Маркевич</p>
+          <h1 class="hero-nickname">Wortoxi</h1>
+          <p class="hero-roles">
+            3D-Дизайнер, Чертёжник-конструктор,<br>
+            Билдер, Начинающий вайбкодер<br>
+            ТГК: <a href="https://t.me/wortoxi" target="_blank" rel="noopener noreferrer" class="inline-link">t.me/wortoxi</a><br>
+          </p>
+        </article>
+
+        <div class="action-wrap">
+          <a href="#projects" class="btn-action">
+            Узнать <span class="btn-arrow btn-arrow--down" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           БЛОК 2: ПРОЕКТ 1 (ОСНОВНОЙ ПРОЕКТ / СТУДИЯ)
+           ==================================================================== -->
+      <section id="projects" class="block-section reveal">
+        <div class="spine-node" aria-hidden="true"></div>
+
+        <article class="card">
+          <div class="section-label">02 / Основной проект</div>
+          <div class="project-grid">
+            <div>
+              <!-- ЗАМЕНИТЬ: Название, описание и ключевая метрика -->
+              <h2 class="project-title">GTAMINE</h2>
+              <p class="project-desc">
+                С 01.08.2020 - Создание 3D моделей: транспорт, аксессуары, предметы. С недавних пор рисую менюшки.<br>
+              </p>
+              <p class="project-metric">
+                <a href="https://gtamine.ru/" target="_blank" rel="noopener noreferrer" class="inline-link">https://gtamine.ru/</a>
+              </p>
+            </div>
+
+            <div class="project-logo-box project-logo-box--full">
+              <img src="assets/gtamine.jpg" alt="Логотип GTAMINE">
+            </div>
+          </div>
+        </article>
+
+        <div class="action-wrap">
+          <!-- ЗАМЕНИТЬ: Ссылка на проект -->
+          <a href="https://gtamine.ru/" target="_blank" rel="noopener noreferrer" class="btn-action">
+            Перейти <span class="btn-arrow btn-arrow--right" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           БЛОК 3: ПРОЕКТ 2 (КОМАНДА / СПИСОК РЕЛИЗОВ С ДАТАМИ)
+           ==================================================================== -->
+      <section class="block-section reveal">
+        <div class="spine-node" aria-hidden="true"></div>
+
+        <article class="card">
+          <div class="section-label">03 / Разработка</div>
+          <div class="project-grid">
+            <div>
+              <!-- ЗАМЕНИТЬ: Название, описание и список релизов -->
+              <h2 class="project-title">STALPRIME</h2>
+              <p class="project-desc">
+                Дизайнер, разработчик и один из владельцев проекта. Идея проекта заключается в возвращении легендарной сборки 2016 года STALKER V1, но в современном обличии с уникальными механиками.
+              </p>
+              <p class="project-metric">
+                <a href="https://t.me/stalprime" target="_blank" rel="noopener noreferrer" class="inline-link">https://t.me/stalprime</a>
+              </p>
+            </div>
+
+            <div class="project-logo-box project-logo-box--full">
+              <img src="assets/stalprime.jpg" alt="Логотип STALPRIME">
+            </div>
+          </div>
+        </article>
+
+        <div class="action-wrap">
+          <a href="https://t.me/stalprime" target="_blank" rel="noopener noreferrer" class="btn-action">
+            Перейти <span class="btn-arrow btn-arrow--right" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           БЛОК 4: ПРОЕКТ 3 (ЗАВЕРШЁННЫЕ РАБОТЫ / АРХИВ)
+           ==================================================================== -->
+      <section class="block-section reveal">
+        <div class="spine-node" aria-hidden="true"></div>
+
+        <article class="card">
+          <div class="section-label">04 / Участие </div>
+          <div class="project-grid">
+            <div>
+              <!-- ЗАМЕНИТЬ: Название, описание и архивные работы -->
+              <h2 class="project-title">HolyWorld</h2>
+              <p class="project-desc">
+                Небольшой период времени оформлял меню и работал с конфигами для обновлений.
+              </p>
+              <ul class="bullet-list">
+                <li>Магазин предметов и китов для ПВП-анархии</li>
+                <li>Конфигурация для грузов</li>
+                <li>Меню Инвестиций</li>
+                <li>Меню Точило</li>
+              </ul>
+              <p class="project-metric">
+                <a href="https://holyworld.ru/" target="_blank" rel="noopener noreferrer" class="inline-link">https://holyworld.ru/</a>
+              </p>
+            </div>
+
+            <div class="project-logo-box project-logo-box--full">
+              <img src="assets/holyworld.jpg" alt="Логотип HolyWorld">
+            </div>
+          </div>
+        </article>
+
+        <div class="action-wrap">
+          <a href="https://holyworld.ru/" target="_blank" rel="noopener noreferrer" class="btn-action">
+            Перейти <span class="btn-arrow btn-arrow--right" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           БЛОК 5: ДОПОЛНИТЕЛЬНО (ХРОНОЛОГИЯ ДОСТИЖЕНИЙ ПО ГОДАМ)
+           ==================================================================== -->
+      <section id="additional" class="block-section reveal">
+        <div class="spine-node" aria-hidden="true"></div>
+
+        <article class="card">
+          <div class="section-label">05 / Хронология</div>
+          <h2 class="timeline-title">Дополнительно:</h2>
+
+          <div class="timeline-list">
+            <!-- ЗАМЕНИТЬ: Достижения по годам -->
+            <div class="timeline-year-group">
+              <h3 class="timeline-year">2026 год:</h3>
+              <p class="timeline-text">
+              Присвоена квалификация Чертёжник-конструктор (по Renga Professional).
+              </p>
+            </div>
+
+            <div class="timeline-year-group">
+              <h3 class="timeline-year">2025 год:</h3>
+              <p class="timeline-text">
+                Призёр Всероссийского школьного ТИМ-чемпионата 2025/2026 от СПбГАСУ.
+              </p>
+            </div>
+
+            <div class="timeline-year-group">
+              <h3 class="timeline-year">2023 год:</h3>
+              <p class="timeline-text">
+                Разработка режима Blocksinburg на GTAMINE. <br>
+                От невышедшего проекта осталось огромное количество акссесуаров, которые есть сейчас на сервере.
+              </p>
+            </div>
+
+            <div class="timeline-year-group">
+              <h3 class="timeline-year">2020 год:</h3>
+              <p class="timeline-text">
+                Активное освоение Blockbench и Photoshop.
+              </p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- ====================================================================
+           БЛОК 6: ПОРТФОЛИО (ГАЛЕРЕЯ РАБОТ)
+           ==================================================================== -->
+      <section id="portfolio" class="block-section reveal">
+        <div class="spine-node" aria-hidden="true"></div>
+
+        <article class="card">
+          <div class="section-label">06 / Портфолио</div>
+          <h2 class="timeline-title">Портфолио</h2>
+          <p class="portfolio-subtitle">
+            Подборка 3D-моделей, интерфейсов, построек и других работ. Нажмите на работу, чтобы открыть крупнее.
+          </p>
+
+          <div class="portfolio-grid">
+            <figure class="portfolio-item" tabindex="0">
+              <div class="portfolio-thumb">
+                <img src="assets/work-1.jpg" alt="Cybertruck — 3D-модель">
+              </div>
+              <figcaption class="portfolio-caption">
+                <span class="portfolio-caption-title">Cybertruck</span>
+                <span class="portfolio-caption-tag">3D-модель</span>
+              </figcaption>
+            </figure>
+
+            <figure class="portfolio-item" tabindex="0">
+              <div class="portfolio-thumb">
+                <img src="assets/work-2.jpg" alt="Проект дома — чертёж и 3D-модель">
+              </div>
+              <figcaption class="portfolio-caption">
+                <span class="portfolio-caption-title">Проект дома</span>
+                <span class="portfolio-caption-tag">Чертёж / 3D</span>
+              </figcaption>
+            </figure>
+
+            <figure class="portfolio-item" tabindex="0">
+              <div class="portfolio-thumb">
+                <img src="assets/work-3.jpg" alt="Humvee — 3D-модель">
+              </div>
+              <figcaption class="portfolio-caption">
+                <span class="portfolio-caption-title">Humvee</span>
+                <span class="portfolio-caption-tag">3D-модель</span>
+              </figcaption>
+            </figure>
+
+            <figure class="portfolio-item" tabindex="0">
+              <div class="portfolio-thumb">
+                <img src="assets/work-4.jpg" alt="Porsche Carrera S — 3D-модель">
+              </div>
+              <figcaption class="portfolio-caption">
+                <span class="portfolio-caption-title">Porsche Carrera S</span>
+                <span class="portfolio-caption-tag">3D-модель</span>
+              </figcaption>
+            </figure>
+
+            <figure class="portfolio-item portfolio-item--wide" tabindex="0">
+              <div class="portfolio-thumb">
+                <img src="assets/work-5.jpg" alt="Интерфейс КПК (STALPRIME) — UI / HUD">
+              </div>
+              <figcaption class="portfolio-caption">
+                <span class="portfolio-caption-title">Интерфейс (STALPRIME)</span>
+                <span class="portfolio-caption-tag">UI / HUD</span>
+              </figcaption>
+            </figure>
+          </div>
+        </article>
+      </section>
+
+      <!-- ====================================================================
+           БЛОК 7: КОНТАКТЫ
+           ==================================================================== -->
+      <section id="contacts" class="block-section reveal">
+        <div class="spine-node" aria-hidden="true"></div>
+
+        <article class="card contacts-card">
+          <div class="section-label">07 / Связь</div>
+          <h2 class="contacts-title">Контакты</h2>
+          <p class="contacts-subtitle">Открыт к предложениям, совместным проектам и сотрудничеству.</p>
+
+          <!-- ЗАМЕНИТЬ: Свои ссылки на соцсети и почту -->
+          <div class="contacts-grid">
+            <a href="https://t.me/Wortoxioff" target="_blank" rel="noopener noreferrer" class="btn-outline">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 5L2 12.5l7 2.5L18 8l-6.5 8.5L17 20l4-15z"/>
+              </svg>
+              Telegram
+            </a>
+
+            <a href="https://github.com/Wortoxi" target="_blank" rel="noopener noreferrer" class="btn-outline">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/>
+              </svg>
+              GitHub
+            </a>
+
+            <a href="https://vk.com/workartoxi" target="_blank" rel="noopener noreferrer" class="btn-outline">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="M7 9l2.5 5L12 9m2 0v6m0-3l3-3m-3 3l3 3"/>
+              </svg>
+              VK
+            </a>
+          </div>
+        </article>
+      </section>
+
+    </div>
+
+    <footer class="site-footer">
+      <!-- ЗАМЕНИТЬ: Твой копирайт -->
+      © 2026 Wortoxi · GitHub Pages
+    </footer>
+  </main>
+
+  <!-- Лайтбокс для просмотра фото портфолио -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр работы">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Закрыть">×</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Предыдущая работа">←</button>
+    <div class="lightbox-stage">
+      <img class="lightbox-img" id="lightbox-img" src="" alt="">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Следующая работа">→</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
