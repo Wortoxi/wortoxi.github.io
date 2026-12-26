@@ -607,6 +607,11 @@ body {
   transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+.portfolio-thumb--contain img {
+  object-fit: contain;
+  padding: 6px;
+}
+
 .portfolio-item:hover .portfolio-thumb img,
 .portfolio-item:hover .portfolio-thumb svg {
   transform: scale(1.03);
